@@ -6,52 +6,15 @@ I build enquiry forms, quoting tools and booking systems for UK service business
 
 [Portfolio](https://kt.enqlayer.com/) · [LinkedIn](https://www.linkedin.com/in/konrad-torzewski-33aba7457/) · [Android app](https://play.google.com/store/apps/details?id=com.enqlayer.salon)
 
-## Two bookings, two reminders. Which booking did we miss?
+A UK salon is piloting my Android booking app, and a UK joinery firm paid me to build its website and customer portal.
 
-In this example, one appointment was booked online and the other was added by hand. Both are due a reminder. The schedule has two entries, but both belong to the online booking.
+AI coding agents write the code. I decide what to build, set the acceptance tests, have a second agent review it, release it and answer for what happens next. Client records and production repositories stay private.
 
-I found a gap in a UK salon’s reminder schedule while checking the diary. Confirmed appointments added by hand could be left out. We fixed the booking flow and added a daily check against confirmed appointments.
-
-I added the duplicate to this fictional test to show why I compare booking IDs.
-
-### Run the check
-
-Save this as `reminders.py` and run `python reminders.py` with Python 3. It uses the standard library and sends nothing.
-
-```python
-from collections import Counter
-
-
-def check(due, scheduled):
-    expected = Counter(due)
-    actual = Counter(scheduled)
-    return dict(expected - actual), dict(actual - expected)
-
-
-# One reminder per eligible booking in this time window.
-due = ["W1", "M2"]  # W1 was booked online, M2 was added by hand
-scheduled = ["W1", "W1"]
-
-missing, extra = check(due, scheduled)
-print("Missing", missing)
-print("Extra", extra)
-
-assert check(due, ["W1", "M2"]) == ({}, {})  # corrected schedule
-assert check(["W1"], ["W1"]) == ({}, {})    # reminders off for M2
-```
-
-```text
-Missing {'M2': 1}
-Extra {'W1': 1}
-```
-
-Try switching reminders off for M2 while leaving it on the schedule. Change the last check to `assert check(["W1"], ["W1", "M2"]) == ({}, {"M2": 1})`. Now the same booking has an extra reminder.
-
-This comparison assumes you already know which reminders are due. Run it for one reminder type and time window at a time. You need a separate delivery record to tell whether a message reached anyone.
+**[Try the examples and see how I can help](https://kt.enqlayer.com/)**
 
 ## EnqLayer Salon
 
-I led the Android release with React Native and Expo. A UK salon is piloting the app for online and manual bookings, Stripe deposits and reminders. The owner can review a drafted reply before sending it and follow the customer’s response in the same conversation.
+I led the Android release with React Native and Expo. A UK salon is piloting the app for online and manual bookings, Stripe deposits and reminders. The owner can review a drafted reply before sending it.
 
 [Try the Android demo on Google Play](https://play.google.com/store/apps/details?id=com.enqlayer.salon) · [Explore EnqLayer Salon](https://salon.enqlayer.com/en-gb/)
 
@@ -67,9 +30,13 @@ Demo mode uses fictional records. It needs no sign-in and sends no customer mess
 
 **Voice receptionist.** I tested what happens when the same appointment request arrives twice. In an isolated database test, both submissions returned the same ID and left one request for review. This is a prototype.
 
-## Working with me
+## How I found the missing reminder
 
-I define the architecture and acceptance tests, direct AI coding agents and assign review separately. I check the rollback plan and verify the result after release. Client records and production repositories stay private.
+While checking a UK salon’s diary I saw that confirmed appointments added by hand could be left out of the reminder schedule. The totals can still look right: one booking may have two reminders and another none. So I compare booking IDs, not counts. We fixed the booking flow and added a daily check.
+
+[Open the Reminder Audit example](https://kt.enqlayer.com/reminder/). It uses fictional data and sends nothing.
+
+## Working with me
 
 [Email me](mailto:konrad@enqlayer.com) a fictional example of an enquiry, quote or booking your team has to check by hand. Please leave out personal details.
 

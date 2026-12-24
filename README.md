@@ -36,7 +36,7 @@ Demo mode uses fictional records. It needs no sign-in and sends no customer mess
 
 ## Selected engineering work
 
-**UK bespoke joinery, paid project.** A customer sends a photo and a brief. The system prepares an AI visualisation and a PDF quote, and no quote goes out until a person approves it. The customer can then choose a time for a measuring visit. The send path passed 146/146 tests.
+**UK bespoke joinery, paid project.** A customer sends a photo and a brief. The system prepares an AI visualisation and a PDF quote, and no quote goes out until a person approves it. The customer can then choose a time for a measuring visit. The permission layer that limits what an AI agent may do passed 146/146 tests.
 
 **EnqLayer Mailroom.** An inbox on Cloudflare Workers and D1, built to return email replies to the original enquiry. A separate webhook records delivery events and rejects unsigned requests.
 

@@ -1,8 +1,8 @@
 # Konrad Torzewski
 
-**AI Automation & Implementation Engineer · Founder of EnqLayer · Glasgow, UK**
+**AI automation engineer in Glasgow, working remotely. Founder of EnqLayer.**
 
-I connect forms, inboxes, calendars and payments for small service businesses, and I run the AI coding agents that build it.
+I connect forms, inboxes, calendars and payments for small businesses, and I run the AI coding agents that build it.
 
 [Portfolio](https://kt.enqlayer.com/) · [For employers](https://kt.enqlayer.com/hire) · [LinkedIn](https://www.linkedin.com/in/konrad-torzewski-33aba7457/) · [Android app](https://play.google.com/store/apps/details?id=com.enqlayer.salon)
 

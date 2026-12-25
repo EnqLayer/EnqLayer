@@ -2,7 +2,7 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile-dark.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.webp">
-  <img src="assets/profile-light.webp" width="838" height="210" alt="Konrad Torzewski, AI automation engineer. One yes before anything goes out.">
+  <img src="assets/profile-light.webp" width="838" alt="Konrad Torzewski, AI automation engineer. One yes before anything goes out.">
 </picture>
 
 **I run AI coding agents, measure how well they do and answer for what they ship.** Founder of EnqLayer in Glasgow, working remotely.

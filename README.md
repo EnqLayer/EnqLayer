@@ -6,7 +6,7 @@ I connect forms, inboxes, calendars and payments for small businesses, and I run
 
 [Portfolio](https://kt.enqlayer.com/) · [For employers](https://kt.enqlayer.com/hire) · [LinkedIn](https://www.linkedin.com/in/konrad-torzewski-33aba7457/) · [Android app](https://play.google.com/store/apps/details?id=com.enqlayer.salon)
 
-A UK salon is piloting my Android booking app, and a UK joinery firm paid me to build its website and customer portal.
+A UK salon is piloting the Android booking app I build at EnqLayer, and a UK joinery firm paid me to build its website and customer portal.
 
 AI coding agents write the code. I decide what to build, set the rules and acceptance tests, have a second agent review it and answer for what is released. Client records and production repositories stay private.
 
@@ -53,5 +53,7 @@ I asked whether every visit in a UK salon’s diary had a reminder. The ones add
 ## Working with me
 
 [Email me](mailto:konrad@enqlayer.com) one task your team still does by hand, with private details taken out. I’ll reply in writing with how I would approach it and how I would test it.
+
+Running a service business? Start with an [Enquiry Workflow Audit, £195](https://enqlayer.com/leak-audit). We follow one enquiry and you get three fixes in order.
 
 © 2026 Konrad Torzewski. All rights reserved.

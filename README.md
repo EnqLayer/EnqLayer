@@ -2,14 +2,14 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile-dark.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.webp">
-  <img src="assets/profile-light.webp" width="838" alt="Konrad Torzewski, AI automation engineer. One yes before anything goes out.">
+  <img src="assets/profile-light.webp" width="838" alt="Konrad Torzewski, AI automation engineer. One yes before a drafted reply goes out.">
 </picture>
 
 **I run AI coding agents, measure how well they do and answer for what they ship.** Founder of EnqLayer in Glasgow, working remotely.
 
 [For employers and clients](https://kt.enqlayer.com/hire) · [LinkedIn](https://www.linkedin.com/in/konrad-torzewski-33aba7457/) · [Android app](https://play.google.com/store/apps/details?id=com.enqlayer.salon)
 
-## What you can check
+## Evidence
 
 | Proof | Number |
 |:--|:--|
@@ -49,7 +49,7 @@ One AI reviewer sorted all 150 and put 71 in the first group. A second, who had 
 
 **Approval checks.** On an earlier EnqLayer platform, a PostgreSQL rule required a matching approval record before any message could go out. All 136 local SQL tests passed in July 2026.
 
-**Email.** Our inbox is [cf-mailroom](https://github.com/wong2/cf-mailroom), an open source project by wong2 that I run on Cloudflare Workers and D1. A delivery webhook, built separately, records what happened to each email and rejects unsigned requests.
+**Email.** Our inbox is [cf-mailroom](https://github.com/wong2/cf-mailroom), an open source project by wong2 that I run on Cloudflare Workers and D1. A delivery webhook, built separately, records delivery events for the emails we send and rejects unsigned requests.
 
 **The missing reminder.** I asked for a reminder for one client and found that visits added by hand got none. Totals hide this, so the check compares booking IDs. [Reminder Audit example](https://kt.enqlayer.com/reminder/) (fictional data).
 

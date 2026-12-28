@@ -77,7 +77,7 @@ One AI reviewer sorted all 150 and put 71 in the first group. A second, who had 
 
 ## Work
 
-**EnqLayer Salon.** I led the Android release with React Native and Expo. A UK salon is piloting the app for online and manual bookings, Stripe deposits and reminders. The owner reviews a drafted reply before it goes. [Try the demo](https://play.google.com/store/apps/details?id=com.enqlayer.salon) (fictional records, no sign in, no messages sent).
+**EnqLayer Salon.** I led the Android release with React Native and Expo. A UK salon is piloting the app for online and manual bookings, Stripe deposits and reminders. The owner reviews a drafted reply before it goes. Since 28 December 2026 our two test salons also have rules for what happens after an event, procedures the owner approves and a history of who approved each reply. The database accepts no rule that would message a client. [Try the demo](https://play.google.com/store/apps/details?id=com.enqlayer.salon) (fictional records, no sign in, no messages sent).
 
 **UK joinery firm, paying client.** A customer sends a photo and a brief. The system prepares an AI visualisation and a PDF quote, and no quote goes out until a person approves it.
 

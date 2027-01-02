@@ -51,6 +51,8 @@ No assistant to hand? [Match me with your job ad](https://kt.enqlayer.com/hire#c
 | **Shared memory** | Every session starts from one register of checked facts, so decisions carry over from agent to agent. |
 | **Private by design** | Agents work without seeing passwords or keys, and client data stays out of free AI models. |
 
+**Take it with you.** [Run AI agents like a company](https://github.com/EnqLayer/agents-like-a-company) is this way of working as files you can copy: task cards, a checker that reads the card before the agent starts, a review card and releases you can undo. MIT licence.
+
 [How I run AI agents](https://kt.enqlayer.com/projects/running-ai-agents)
 
 ## Work with me

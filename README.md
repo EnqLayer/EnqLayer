@@ -3,7 +3,9 @@
   <img src="assets/hero.webp" width="100%" alt="Konrad Torzewski, AI Product Founder. I run teams of AI agents the way I ran my own companies. In six months they took EnqLayer from an idea to Google Play.">
 </picture>
 
-**I set the goal, split the work, check it and answer for the result.** AI coding agents (Claude Code and Codex) write the code. That is how [EnqLayer](https://enqlayer.com), a CRM with an AI assistant for service businesses, went from an idea to [Google Play](https://play.google.com/store/apps/details?id=com.enqlayer.salon) in six months. I can do the same for your team: remote contracts and permanent roles.
+**I set the goal, split the work, measure the quality and answer for the result.** AI coding agents (Claude Code and Codex) write the code. That is how [EnqLayer](https://enqlayer.com), a CRM with an AI assistant for service businesses, went from an idea to [Google Play](https://play.google.com/store/apps/details?id=com.enqlayer.salon) in six months. I can do the same for your team.
+
+**Open to** Head of AI, AI product and AI operations roles, permanent or contract, remote from Glasgow.
 
 [For employers](https://kt.enqlayer.com/hire) · [My CV](https://kt.enqlayer.com/work/assets/Konrad_Torzewski_CV_EN.pdf) · [Email me](mailto:konrad@enqlayer.com)
 
@@ -41,9 +43,9 @@ No assistant to hand? [Match me with your job ad](https://kt.enqlayer.com/hire#c
 
 | | |
 |:--|:--|
+| **Evals before customers** | A new version of an AI chat answers control questions about price and promises before it goes live. A version that fails gets no traffic. |
 | **Task cards** | Each card names the goal, the files, the limits and the test it has to pass. A check reads cards before the agents start. |
 | **Independent review** | Whoever writes a change never reviews it, and the reviewer can send it back. |
-| **Evals before customers** | A new version of an AI chat answers control questions about price and promises before it goes live. |
 | **Releases you can undo** | Every database release is rehearsed in a transaction that is rolled back, and has an undo script. |
 | **People decide** | Money, contracts, prices, new accounts, store releases, deletions and first contact with a company wait for my yes. |
 | **Shared memory** | Every session starts from one register of checked facts, so decisions carry over from agent to agent. |
